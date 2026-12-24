@@ -13025,17 +13025,40 @@ html.mf body#lpRoot section#pricing #benefits .mfp-t:nth-child(6)>:is(b,span){co
 html.mf body#lpRoot:not(#legacy-ui):not(#legacy-fonts):not(#lla-p1) section#pricing #benefits .mfp-t>b{font:600 var(--offer-title,30px)/1.12 'Playfair Display',Georgia,serif!important;letter-spacing:-.025em!important;white-space:normal!important;text-wrap:balance!important;margin:16px 0 7px!important}
 @media(max-width:740px){#benefits{--offer-title:clamp(25px,7.2vw,28px)}}
 html.mf body#lpRoot:not(#legacy-ui):not(#legacy-fonts):not(#lla-p1) section#pricing #benefits .mfp-t>span{font:400 16px/1.38 Inter,sans-serif!important;white-space:normal!important;margin-top:4px!important}
-.benefit-nav{display:none}
+.benefit-nav,.mini-offer{display:none}
 @media(max-width:740px){
-html.mf body#lpRoot:not(#legacy-ui):not(#legacy-fonts):not(#lla-p1) section#pricing #benefits{grid-template-columns:none!important;grid-auto-flow:column!important;grid-auto-columns:100%!important;gap:12px!important;overflow-x:auto!important;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;margin-top:8px!important;max-width:100%;min-width:0}
-#benefits::-webkit-scrollbar{display:none}
-html.mf body#lpRoot #pricing #benefits .mfp-t{scroll-snap-align:start;scroll-snap-stop:always;box-shadow:none!important}
-.benefit-nav{display:flex;align-items:center;gap:6px;margin-top:12px;color:#0a1a40;font:600 14px Inter,sans-serif}
-.benefit-nav strong{font:600 clamp(17px,5vw,22px) 'Playfair Display',serif;margin-right:auto}
-.benefit-nav button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #bfd4ef;background:#eff6ff;color:#102954;border-radius:50%;cursor:pointer;padding:0}
-.benefit-nav button:last-child{background:#102954;color:white;border-color:#102954}
-.benefit-nav button:before{content:'';width:9px;height:9px;border-top:2px solid;border-right:2px solid;transform:rotate(45deg);margin-right:4px}
-.benefit-nav button:first-of-type:before{transform:rotate(225deg);margin:0 0 0 4px}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card{display:flex!important;flex-direction:column!important;padding:16px!important;gap:0!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card>*{width:100%;box-sizing:border-box}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .bf-tag{align-self:flex-start!important;width:auto!important;margin:0 0 6px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-title{margin:0!important;font-size:clamp(22px,6.6vw,28px)!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-price{margin:6px 0!important;padding:0!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-now{font-size:50px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-after{margin:0!important;padding:0 0 8px!important;font-size:14px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .bf-code{padding:6px 0!important;margin:0!important;font-size:13px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits{display:flex!important;flex-direction:column!important;gap:0!important;margin:0 0 10px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t{display:grid!important;grid-template-columns:54px 1fr!important;gap:0 10px!important;padding:6px 0!important;background:white!important;border:0!important;border-top:1px solid #dce5ef!important;border-radius:0!important;box-shadow:none!important;align-items:center!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t:before,html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>b,html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>span{display:none!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button{display:block!important;background:none;border:0;text-align:left;padding:0 18px 0 0;position:relative;color:#0a1a40;font:600 clamp(14px,4vw,17px)/1.22 Inter,sans-serif;cursor:pointer;min-height:44px}
+.mini-offer:after{content:'+';position:absolute;right:0;top:50%;transform:translateY(-50%);color:#23508a;font:400 21px Inter}
+.mini-offer[aria-expanded=true]:after{content:'−'}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button[aria-expanded=true]~span{grid-column:1/-1;display:block!important;color:#193657!important;-webkit-text-fill-color:#193657!important;padding:5px 0!important;font-size:15px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .pillar-media{width:54px!important;height:42px!important;border-radius:7px}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .pk-btn{order:2;margin:0!important;min-height:50px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .pk-btn:last-child{display:none!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .pk-foot{order:3;margin:7px 0!important;font-size:13px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-secure{order:4;margin:0!important;padding:7px 0 0!important;gap:6px!important}
+}
+.offerNote{display:none}
+@media(max-width:740px){
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important;margin:10px 0 12px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t{display:block!important;position:relative!important;aspect-ratio:1/1!important;width:100%!important;border:1px solid #c7d9ed!important;border-radius:11px!important;padding:0!important;background:#f2f7ff!important;min-height:0!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .pillar-media{width:100%!important;height:54%!important;border-radius:0!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;padding:54% 1px 0!important;text-align:center!important;font:650 clamp(11px,3.55vw,16px)/1.14 Inter,sans-serif!important;letter-spacing:-.025em!important;white-space:pre-line!important;background:transparent!important;border-radius:10px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button:after{content:'+';background:#0a1a40d9;border-radius:50%;color:white;top:4px;right:4px;transform:none;width:18px;height:18px;font:16px/18px Inter}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button[aria-expanded=true]{box-shadow:inset 0 0 0 2px #2172d9}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button[aria-expanded=true]:after{content:'−'}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits .mfp-t>button[aria-expanded=true]~span{display:none!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .offerNote:not(:empty){display:block;margin:0 0 12px;font:14px/1.4 Inter;color:#11284b;text-align:left}
 }
 </style></head><body id="lpRoot">
 <nav class="nav" id="nav">
@@ -13484,10 +13507,13 @@ html.mf body#lpRoot #pricing #benefits .mfp-t{scroll-snap-align:start;scroll-sna
 phone()}catch(e){}})();</script>
 <script>
 const $=id=>document.getElementById(id),m=$('enrollModal');
-const rail=$('benefits'),cards=[...rail.children];
-function currentCard(){return Math.round(rail.scrollLeft/(rail.clientWidth+12))}
-rail.addEventListener('scroll',()=>{const label=(currentCard()+1)+' / '+cards.length;if($('slideCount').textContent!==label)$('slideCount').textContent=label},{passive:true});
-document.querySelectorAll('.benefit-nav button').forEach((btn,i)=>btn.onclick=()=>{const ix=(currentCard()+(i?1:-1)+cards.length)%cards.length;rail.scrollTo({left:ix*(rail.clientWidth+12),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});
+const shortLabels=['18 Live\nClasses','Personalized\nProtocol','Lingo CGM\n14 Days','2 Power\nSessions','Julie’s VIP\nMasterclass','$100 Back\nin Credit'];
+const note=document.createElement('div');note.className='offerNote';note.id='offerNote';note.setAttribute('aria-live','polite');$('benefits').after(note);
+[...$('benefits').children].forEach((el,i)=>{
+const btn=document.createElement('button');btn.type='button';btn.className='mini-offer';btn.textContent=shortLabels[i];btn.setAttribute('aria-expanded','false');
+const desc=el.querySelector('span');desc.id='detail-'+i;btn.setAttribute('aria-controls',desc.id);el.insertBefore(btn,desc);
+btn.setAttribute('aria-controls','offerNote');btn.onclick=()=>{const open=btn.getAttribute('aria-expanded')==='false';document.querySelectorAll('.mini-offer').forEach(b=>b.setAttribute('aria-expanded','false'));btn.setAttribute('aria-expanded',String(open));note.replaceChildren();if(open){const title=document.createElement('strong');title.textContent=el.querySelector('b').textContent+'. ';note.append(title,desc.textContent)}}
+});
 function compact(){document.querySelectorAll('.dp-card').forEach((card,i)=>{const opt=$('emDate').options[i+1];card.querySelector('.dp-et').textContent=opt.dataset.et+' ET';card.querySelector('.dp-alt').textContent=opt.dataset.pt+' PT'})}
 window.addEventListener('resize',compact);$('emDate').addEventListener('change',()=>queueMicrotask(compact));
 function popup(){    var dlg=document.querySelector('#enrollModal .em-dialog'); if(!dlg||dlg.querySelector('.mock-footer')) return;
