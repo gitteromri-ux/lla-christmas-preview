@@ -13249,6 +13249,28 @@ html.mf body#lpRoot section#pricing#pricing#pricing#pricing#pricing#pricing#pric
 html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing #benefits#benefits button.stripToggle{min-height:44px!important}
 html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing #benefits#benefits{gap:3px!important}
 }
+@media(max-width:740px){
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits{gap:5px!important;padding:7px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits .mfp-t:nth-child(n){grid-template-columns:clamp(52px,15vw,70px) 1fr!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits .mfp-t:nth-child(n) .pillar-media{width:calc(100% - 5px)!important;height:48px!important;margin-left:6px}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits button.stripToggle{font:600 20px/1.12 'Playfair Display',Georgia,serif!important;letter-spacing:-.025em!important;display:grid;grid-template-columns:1fr 10px;column-gap:6px;row-gap:3px;padding:7px 10px 7px 11px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits button.stripToggle:after{grid-column:2;grid-row:1/3}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits button.stripToggle .keyFact{grid-column:1;font:500 16px/1.18 Inter,sans-serif;letter-spacing:-.018em;color:#203953}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits button.stripToggle[aria-expanded=true] .keyFact{display:none}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-title{font-size:clamp(25px,7.5vw,32px)!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-after,html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .session-call{font-size:16px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .pk-btn{font-size:21px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .session-call{font-weight:600!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-head .section-title{font-size:clamp(20px,6.15vw,28px)!important}
+}
+@media(max-width:740px){
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .holiday{padding:5px 11px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .offer-main{padding:6px 14px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .session-call{padding:3px 0!important;margin:4px 0 6px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card .mfp-secure{margin-top:3px!important;padding-top:3px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits{gap:4px!important;padding:5px 7px!important}
+html.mf body#lpRoot #pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing#pricing .mfp-card #benefits#benefits button.stripToggle{padding-block:6px!important}
+}
 </style></head><body id="lpRoot">
 <nav class="nav" id="nav">
   <div class="container nav-inner">
@@ -13699,10 +13721,12 @@ phone()}catch(e){}})();</script>
 <script>
 const $=id=>document.getElementById(id),m=$('enrollModal');
 const phoneView=matchMedia('(max-width:740px)');
-function updateSummary(){document.querySelector('.session-call').lastChild.textContent=phoneView.matches?'2 × 30 min one-on-one sessions':'Two private one-on-one sessions included'}
+function updateSummary(){document.querySelector('.session-call').lastChild.textContent=phoneView.matches?'Two 30-minute private sessions':'Two private one-on-one sessions included'}
 phoneView.addEventListener('change',updateSummary);updateSummary();
 document.querySelectorAll('.compact-copy').forEach((copy,i)=>{
 const button=document.createElement('button');button.type='button';button.className='stripToggle';button.textContent=copy.querySelector('strong').textContent;copy.id='detail'+i;button.setAttribute('aria-controls',copy.id);button.setAttribute('aria-expanded','false');copy.before(button);
+const facts=['50 minutes weekly, online','Based on your biomarkers','14-day sensor, free U.S. shipping','2 × 30 min with an expert','30 days of on-demand access','Toward your next course'];
+const fact=document.createElement('span');fact.className='keyFact';fact.textContent=facts[i];fact.style.cssText='color:#152e48!important;-webkit-text-fill-color:#152e48!important;font:500 16px/1.18 Inter,sans-serif!important;letter-spacing:-.018em!important';button.append(fact);
 button.onclick=()=>button.setAttribute('aria-expanded',String(button.getAttribute('aria-expanded')!=='true'));
 });
 /* Benefits are included in the HTML so they render without JavaScript. */
